@@ -96,116 +96,341 @@
 
 ---
 
-## ⭐ Featured Portfolio Projects
+## Flagship Analytics Projects Suite
 
-> 🌐 **Interactive Portfolio:** Filter all 10+ projects by tool (*Power BI, SQL, Python, Excel*) and inspect live dashboards & data models at [**ravinder0710.github.io**](https://ravinder0710.github.io).
+<p align="left">
+  <a href="https://ravinder0710.github.io/#projects" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/🌐_Explore_Interactive_Web_Portfolio-ravinder0710.github.io-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Web Portfolio" />
+  </a>
+</p>
 
-### 1. 🍽️ Emperor Cuisine Restaurant Analytics
-🔗 **Repository:** [**emperor-restaurant-analytics-powerbi**](https://github.com/ravinder0710/emperor-restaurant-analytics-powerbi) &nbsp;|&nbsp; 📄 [**Live Case Study**](https://ravinder0710.github.io/emperor-project.html)  
-🛠️ **Stack:** `Power BI` · `Star Schema` · `DAX` · `Power Query` · `KPI Reporting`  
-- Gathered reporting requirements and conducted KPI gap analysis to address limited sales, customer behaviour, and reservation visibility across **5 branches**; developed a **24-page Power BI dashboard** using **11 dimension and 12 fact tables**.
-- Created DAX measures for sales, customer loyalty, and branch performance; analysed **RM20.7M in sales against a RM20M target (103.5% achievement)**, supporting performance monitoring and improvement opportunities.
+> 💡 **Interactive Recruiter View**: You can filter all projects by technology (*Power BI, SQL, Python, Excel*) and inspect full-resolution data architecture pipelines directly in your browser at [**ravinder0710.github.io/#projects**](https://ravinder0710.github.io/#projects).
+
+---
+
+### 🌟 Enterprise Automated Honda Sales Analytics Pipeline & Live Power BI Dashboard
+🔗 **Repository**: <a href="https://github.com/ravinder0710/honda-sales-analytics-powerbi-n8n" target="_blank" rel="noopener noreferrer"><b>honda-sales-analytics-powerbi-n8n</b></a> | 🎮 <a href="https://ravinder0710.github.io/honda-walkthrough.html" target="_blank" rel="noopener noreferrer"><b>Live Project Walkthrough</b></a>  
+🛠️ **Tech Stack**: `Power BI (DirectQuery)` · `Neon Serverless PostgreSQL` · `n8n Automation` · `Python` · `DAX`  
+🚨 **Proactive Problem Detection**: Eliminated 48–72 hr decentralized CSV delays and silent dealer margin/discount calculation leakage by flagging intraday stockouts (38→24 day holding compression) and schema anomalies before ingestion.  
+🤖 **Automated Decision-Support Workflow**: Engineered a zero-touch automated cloud ETL workflow via `n8n` webhooks and Python validators syncing showroom feeds straight into AWS Neon PostgreSQL, powering a 4-page DirectQuery cockpit.  
+💰 **Measured Business ROI**: Audited **₹59.63 Cr gross sales (5,617 units)** in near real-time, isolated Activa 6G (38.4% volume) & NBFC financing lift (+22% conversion), and **eliminated 100% of recurring ETL/cloud licensing costs (₹0.00/mo)**.  
+📊 **Core Project KPIs**: `₹59.63 Cr Total Revenue` · `5,617 Units Sold` · `₹1.06L Average Unit Price` · `4-Page DirectQuery Cockpit` · `₹0.00/mo Cloud Infrastructure`
 
 <table>
   <tr>
-    <td width="50%" align="center"><b>📊 Executive Overview Dashboard</b></td>
-    <td width="50%" align="center"><b>🏗️ Data Architecture & Star Schema</b></td>
+    <td width="50%" align="center"><b>📊 Executive Operational Cockpit (Page 2) & Segment Drilldown (Page 4)</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Analytical Pipeline</b></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/ravinder0710/emperor-restaurant-analytics-powerbi"><img src="https://raw.githubusercontent.com/ravinder0710/emperor-restaurant-analytics-powerbi/main/page_01_overview.png" width="400" alt="Emperor Cuisine Overview" /></a></td>
-    <td align="center"><a href="https://github.com/ravinder0710/emperor-restaurant-analytics-powerbi"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/emperor-restaurant-analytics-powerbi_pipeline.png" width="400" alt="Emperor Restaurant Data Architecture Pipeline" /></a></td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/honda-sales-analytics-powerbi-n8n" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710.github.io/main/assets/honda/dashboard_2_overview.png" width="100%" alt="Honda Operational Overview Cockpit (Page 2)" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/ravinder0710/honda-sales-analytics-powerbi-n8n" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710.github.io/main/assets/honda/dashboard_4_segment_analysis.png" width="100%" alt="Honda Segment & Matrix Analysis (Page 4)" />
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/honda-sales-analytics-powerbi-n8n" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/honda-sales-analytics-powerbi-n8n_pipeline.png" width="100%" alt="Honda Two-Wheelers Data Architecture Pipeline" />
+      </a>
+    </td>
   </tr>
 </table>
 
 ---
 
-### 2. 🏦 Bank Loan Analytics
-🔗 **Repository:** [**bank-loan-analysis-sql-powerbi-python**](https://github.com/ravinder0710/bank-loan-analysis-sql-powerbi-python) &nbsp;|&nbsp; 📄 [**Live Case Study**](https://ravinder0710.github.io/bank-loan-project.html)  
-🛠️ **Stack:** `MySQL` · `Power BI` · `Python` · `Tableau` · `DAX` · `Data Validation`  
-- Investigated loan portfolio quality, repayment performance, and recovery risks across **38K+ loan records** to identify potential areas of credit risk.
-- Wrote **35+ MySQL queries**, built **Power BI and Tableau dashboards**, and performed **UAT-style data validation in Python for 100% metric parity**; analysed **$436M in funded loans**, identified approximately **86% good loans** and **$28M in unrecovered charged-off loans**.
+### 1. 🏦 Bank Loan Portfolio Risk & Liquidity Analytics
+🔗 **Repository**: <a href="https://github.com/ravinder0710/bank-loan-analysis-sql-powerbi-python" target="_blank" rel="noopener noreferrer"><b>bank-loan-analysis-sql-powerbi-python</b></a>  
+🛠️ **Tech Stack**: `MySQL` · `Power BI` · `Python (Pandas, Seaborn)` · `DAX`  
+🚨 **Proactive Problem Detection**: Surfaced silent DTI exposure and high-default risk clustering across Grades E–G and Charged-Off tranches (**13.82% bad loan ratio / $28.25M unrecovered capital write-off**) before delinquent cohorts eroded institutional liquidity.  
+🤖 **Automated Decision-Support Workflow**: Engineered a **"SQL-First Single Source of Truth"** reconciliation engine (37 automated MySQL CTEs & window queries) coupled with Power BI risk stratification rules triggering automated Good vs. Bad loan segmentation.  
+💰 **Measured Business ROI**: Reconciled **$435.76M disbursed capital against $473.07M collections** with 0 balance mismatch, isolated **+$65.56M healthy capital surplus**, and benchmarked default recovery (**56.9%**) for immediate underwriting reserve adjustments.  
+📊 **Core Project KPIs**: `38,576 Loan Records` · `$435.8M Disbursed` · `$473.1M Collected` · `86.2% Good Loan Surplus` · `13.8% Bad Loan Ratio` · `56.9% Recovery Benchmark`
 
 <table>
   <tr>
-    <td width="50%" align="center"><b>📊 Power BI Summary & Overview</b></td>
+    <td width="50%" align="center"><b>📊 Interactive Dashboards (Page 1 Summary & Page 2 Overview)</b></td>
     <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
   </tr>
   <tr>
-    <td align="center">
-      <a href="https://github.com/ravinder0710/bank-loan-analysis-sql-powerbi-python"><img src="https://raw.githubusercontent.com/ravinder0710/bank-loan-analysis-sql-powerbi-python/main/dashboard_summary_view.png" width="400" alt="Bank Loan Summary View" /></a>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/bank-loan-analysis-sql-powerbi-python" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/bank-loan-analysis-sql-powerbi-python/main/dashboard_summary_view.png" width="400" alt="Bank Loan Summary View (Page 1)" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/ravinder0710/bank-loan-analysis-sql-powerbi-python" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/bank-loan-analysis-sql-powerbi-python/main/dashboard_overview_view.png" width="400" alt="Bank Loan Overview & Trends View (Page 2)" />
+      </a>
     </td>
-    <td align="center">
-      <a href="https://github.com/ravinder0710/bank-loan-analysis-sql-powerbi-python"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/bank-loan-analysis-sql-powerbi-python_pipeline.png" width="400" alt="Bank Loan Data Architecture Pipeline" /></a>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/bank-loan-analysis-sql-powerbi-python" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/bank-loan-analysis-sql-powerbi-python_pipeline.png" width="400" alt="Bank Loan Data Architecture Pipeline" />
+      </a>
     </td>
   </tr>
 </table>
 
 ---
 
-### 3. 🛒 Global Retail Sales & Profit Analysis
-🔗 **Repository:** [**adventure-works-sales-profit-excel**](https://github.com/ravinder0710/adventure-works-sales-profit-excel) &nbsp;|&nbsp; 📄 [**Live Case Study**](https://ravinder0710.github.io/adventure-project.html)  
-🛠️ **Stack:** `Advanced Excel` · `Power Pivot` · `DAX` · `Power Query` · `Gap Analysis`  
-- Addressed limited visibility into sales trends, profitability, and underperforming SKUs across **6 markets (60K+ orders)**; built an interactive Excel dashboard using **Power Pivot, DAX, and Power Query**, replacing manual VLOOKUP sheets with DAX measures and a **macro-enabled filter reset**.
-- Analysed **$307M revenue (41% margin)** and conducted SKU gap analysis identifying **448 zero-sales products out of 606** for portfolio review.
+### 2. 🛡️ Financial Fraud Behavioral Risk & Anomaly Intelligence
+🔗 **Repository**: <a href="https://github.com/ravinder0710/fraud-intelligence-dashboard-powerbi-claude-MCP" target="_blank" rel="noopener noreferrer"><b>fraud-intelligence-dashboard-powerbi-claude-MCP</b></a>  
+🛠️ **Tech Stack**: `Power BI` · `FastMCP (Claude AI Server)` · `DAX` · `Forensic Behavioral Modeling`  
+🚨 **Proactive Problem Detection**: Detected high-velocity fraud vectors in real time — flagging **10.2× risk uplift on foreign IP logins (24.8% fraud)**, **6.6× uplift on 3+ failed logins**, and **3.6× uplift on first-time beneficiaries** across 37,901 transactions.  
+🤖 **Automated Decision-Support Workflow**: Engineered an autonomous **Power BI FastMCP + Claude AI surveillance copilot** with zero credential leakage to audit semantic models programmatically and convert anomalies into **P1/P2/P3 hard control rules** (step-up MFA, cooling periods, velocity caps).  
+💰 **Measured Business ROI**: Audited **₦784M payment volume**, flagged **924 compromised events (₦19.0M direct exposure)** with a **+44.4-pt fraud risk score separation (92.7 vs 48.3)**, compressing analyst triage from hours to seconds.  
+📊 **Core Project KPIs**: `37,901 Highbridge Logs` · `924 Confirmed Fraud Cases` · `₦19.0M Compromised Volume` · `2.44% Fraud Incident Rate` · `10.2x Foreign IP Risk Uplift`
 
 <table>
   <tr>
-    <td width="50%" align="center"><b>📊 Time Analysis Dashboard</b></td>
-    <td width="50%" align="center"><b>🏗️ Power Pivot Star Schema Pipeline</b></td>
+    <td width="50%" align="center"><b>📊 Interactive Dashboards (Page 1 Overview & Page 2 Forensics)</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/ravinder0710/adventure-works-sales-profit-excel"><img src="https://raw.githubusercontent.com/ravinder0710/adventure-works-sales-profit-excel/main/dashboard_time_analysis.png" width="400" alt="AdventureWorks Sales & Margin Trends" /></a></td>
-    <td align="center"><a href="https://github.com/ravinder0710/adventure-works-sales-profit-excel"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/adventure-works-sales-profit-excel_pipeline.png" width="400" alt="AdventureWorks Data Architecture Pipeline" /></a></td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/fraud-intelligence-dashboard-powerbi-claude-MCP" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/fraud-intelligence-dashboard-powerbi-claude-MCP/main/dashboard_overview_page.png" width="400" alt="Fraud Investigation Command Center (Page 1)" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/ravinder0710/fraud-intelligence-dashboard-powerbi-claude-MCP" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/fraud-intelligence-dashboard-powerbi-claude-MCP/main/dashboard_descriptions_page.png" width="400" alt="Forensic Anomaly & Factor Diagnostics (Page 2)" />
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/fraud-intelligence-dashboard-powerbi-claude-MCP" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/fraud-intelligence-dashboard-powerbi_pipeline.png" width="400" alt="Fraud Data Architecture Pipeline" />
+      </a>
+    </td>
   </tr>
 </table>
 
 ---
 
-### 4. 📉 Customer Churn Analysis
-🔗 **Repository:** [**customer-churn-analysis-python**](https://github.com/ravinder0710/customer-churn-analysis-python) &nbsp;|&nbsp; 📄 [**Live Case Study**](https://ravinder0710.github.io/churn-project.html)  
-🛠️ **Stack:** `Python` · `Pandas` · `NumPy` · `Seaborn` · `EDA` · `RCA`  
-- Investigated customer attrition patterns and recurring revenue impact across **10,000 customers**; combined and cleaned **3 datasets containing 4,600+ support records** using Pandas for customer-level analysis.
-- Identified a **27% churn rate (2,727 customers)**, approximately **$73K in monthly revenue at risk**, and higher churn among month-to-month customers during their **first 12 months**, highlighting customer retention priorities.
+### 3. 💰 Personal Finance & Wealth Cash-Flow Intelligence
+🔗 **Repository**: <a href="https://github.com/ravinder0710/personal-financial-analytics-powerbi" target="_blank" rel="noopener noreferrer"><b>personal-financial-analytics-powerbi</b></a>  
+🛠️ **Tech Stack**: `Power BI` · `DAX Time Intelligence` · `Power Query` · `Dynamic SVG Visuals`  
+🚨 **Proactive Problem Detection**: Flagged silent discretionary lifestyle creep (**51% "Want" allocation totaling $653.8K**) and member-level savings deficits falling beneath the 30% financial solvency guardrail.  
+🤖 **Automated Decision-Support Workflow**: Built an automated budget threshold engine using DAX Time Intelligence (`MTD`, `YTD`, `YoY`) and dynamic SVG progress gauges to continuously trigger overspend alerts and reallocate cash flows.  
+💰 **Measured Business ROI**: Reconciled **$1.82M inflow against $1.28M outflow**, driving a **+45.08% YoY net surplus surge** and lifting household savings velocity from **24.98% to 33.86% (+8.88% pts)** in 2024.  
+📊 **Core Project KPIs**: `2,216 Household Entries` · `$1.82M Total Inflow` · `$1.28M Total Outflow` · `29.57% Cumulative Savings Rate` · `33.86% 2024 Savings Benchmark`
 
 <table>
   <tr>
-    <td width="50%" align="center"><b>📊 Customer Risk Distribution</b></td>
-    <td width="50%" align="center"><b>🏗️ Python EDA & Feature Pipeline</b></td>
+    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/ravinder0710/customer-churn-analysis-python"><img src="https://raw.githubusercontent.com/ravinder0710/customer-churn-analysis-python/main/customer_distribution_by_churn_risk.png" width="400" alt="Customer Churn Risk Overview" /></a></td>
-    <td align="center"><a href="https://github.com/ravinder0710/customer-churn-analysis-python"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/customer-churn-analysis-python_pipeline.png" width="400" alt="Customer Churn Data Architecture Pipeline" /></a></td>
+    <td align="center"><a href="https://github.com/ravinder0710/personal-financial-analytics-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/personal-financial-analytics-powerbi/main/page_1_financial_overview.png" width="400" alt="Personal Finance Dashboard Overview" /></a></td>
+    <td align="center"><a href="https://github.com/ravinder0710/personal-financial-analytics-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/personal-financial-analytics-powerbi_pipeline.png" width="400" alt="Personal Finance Data Architecture Pipeline" /></a></td>
   </tr>
 </table>
 
 ---
 
-## 📂 Additional End-to-End Analytics Projects
+### 4. 🛒 Global Retail Sales & Profit Intelligence (AdventureWorks DW)
+🔗 **Repository**: <a href="https://github.com/ravinder0710/adventure-works-sales-profit-excel" target="_blank" rel="noopener noreferrer"><b>adventure-works-sales-profit-excel</b></a>  
+🛠️ **Tech Stack**: `Microsoft Excel (Power Pivot)` · `Power Query` · `DAX (xVelocity Engine)`  
+🚨 **Proactive Problem Detection**: Uncovered a severe silent inventory capital trap — isolating **448 of 606 catalog SKUs (73.9%) as completely unsold dead inventory** draining warehouse carrying capital, while detecting 95.43% profit dependency on >$150 tiers.  
+🤖 **Automated Decision-Support Workflow**: Replaced brittle manual VLOOKUP spreadsheets with a normalized Star Schema (`xVelocity` in-memory engine) and automated DAX catalog-audit measures (`[All Products] - [Sold Products]`) for instant SKU rationalization.  
+💰 **Measured Business ROI**: Modeled **$307.09M revenue & $126.29M operating profit (41.1% margin)** across 60,400 orders, pinpointing **$67.65M (53.56%) profit concentration** in the 50+ cohort to realign marketing ROI & liquidate 448 dead SKUs.  
+📊 **Core Project KPIs**: `60,400 Orders` · `$307.09M Total Revenue` · `$126.29M Operating Profit` · `41.1% Profit Margin` · `73.9% Dead Inventory Flagged`
 
-| Project | Domain | Core Stack | Key Outcomes |
-| :--- | :--- | :--- | :--- |
-| [**Honda Sales Analytics Pipeline**](https://github.com/ravinder0710/honda-sales-analytics-powerbi-n8n) | Automotive Retail | `Power BI (DirectQuery)` · `PostgreSQL` · `n8n` · `Python` | **₹59.63 Cr** revenue across **5,617 units**; automated webhook ETL into Neon PostgreSQL |
-| [**Healthcare Provider RCM Suite**](https://github.com/ravinder0710/healthcare-provider-analytics-powerbi) | Healthcare RCM | `Power BI` · `DAX` · `Star/Snowflake Schema` · `SQL` | **5,000 encounters**, **£3.36M billing** reconciled, **£1.13M self-pay risk** isolated |
-| [**Meta Ad Campaign Performance**](https://github.com/ravinder0710/meta-ad-campaign-performance-powerbi) | Marketing Analytics | `Power BI` · `DAX Field Parameters` · `PostgreSQL` | **400,000 ad events**, **$2.54M spend** audited, **5.69% Stories CVR** identified |
-| [**HR Workforce Intelligence**](https://github.com/ravinder0710/hr-workforce-intelligence-powerbi) | People Analytics | `Power BI` · `Power Query` · `DAX` | **2,925 employees**, **16.82% attrition** diagnosed, rule-based promotion/review flags |
-| [**Coffee Shop Sales & Expansion**](https://github.com/ravinder0710/coffee-shop-sales-sql-powerbi) | F&B / Expansion | `PostgreSQL` · `MySQL` · `Power BI` · `DAX` | **149,116 POS transactions**, **14 metro markets** scored for unit economics |
-| [**Personal Finance & Cash-Flow BI**](https://github.com/ravinder0710/personal-financial-analytics-powerbi) | Wealth & Budgeting | `Power BI` · `DAX Time Intelligence` · `Power Query` | **$1.82M inflow vs $1.28M outflow** reconciled, **+45.08% YoY** net surplus |
+<table>
+  <tr>
+    <td width="50%" align="center"><b>📊 Time Analysis Dashboard Overview</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/adventure-works-sales-profit-excel" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/adventure-works-sales-profit-excel/main/dashboard_time_analysis.png" width="400" alt="AdventureWorks Sales & Margin Trends" />
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/adventure-works-sales-profit-excel" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/adventure-works-sales-profit-excel_pipeline.png" width="400" alt="AdventureWorks Data Architecture Pipeline" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🎓 Relevant Training & Education
+### 5. 🚌 Public Transit & Fleet Operations Intelligence Dashboard
+🔗 **Repository**: <a href="https://github.com/ravinder0710/public-transit-fleet-operations-excel-claude-MCP" target="_blank" rel="noopener noreferrer"><b>public-transit-fleet-operations-excel-claude-MCP</b></a>  
+🛠️ **Tech Stack**: `Microsoft Excel` · `Power Pivot` · `DAX` · `Claude AI FastMCP` · `Power Query`  
+🚨 **Proactive Problem Detection**: Automatically flagged severe fleet misallocation across 6,587 journeys — isolating **29 over-utilized buses (≥90% rush-hour overcrowding)** alongside **19 under-utilized buses (<50% load)** wasting fuel & asset capacity.  
+🤖 **Automated Decision-Support Workflow**: Built an **AI-augmented FastMCP + Claude bridge** linked directly to an Excel Power Pivot Star Schema (`Dim_buses`, `Dim_routes`) to run automated load-factor checks and output fleet dispatch reallocation plans.  
+💰 **Measured Business ROI**: Delivered schedule-rebalancing blueprints redistributing capacity from low-density lines (`South Line: 185 riders`) to trunk corridors (`East-West Express: 1,322 riders`), reducing wait spikes without purchasing additional buses.  
+📊 **Core Project KPIs**: `6,587 Transit Trips` · `35% Over-Utilized Fleet Flagged` · `23% Slack Capacity Reclaimed` · `East-West Express Trunk Corridor` · `AI FastMCP Bridge`
 
-- **Data Analytics:** Google Data Analytics and Microsoft Data Analytics coursework – *Coursera*
-- **Business Analysis:** BRD/FRD Documentation, User Stories, Agile/Scrum & UAT – *upGrad*
-- **Excel & Power BI:** Microsoft Excel, Data Analysis & Dashboards, Power BI – *Coursera; Data with Decision*
-- **SQL:** Complete SQL Bootcamp – *Ankit Bansal & Sumit Mittal*
-- **Python for Data Analysis:** Python, Pandas and data analysis coursework – *upGrad*
-- **Education:** **B.Tech, Mechanical Engineering** – Rajasthan Technical University (RTU), Rajasthan, India
+<table>
+  <tr>
+    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/ravinder0710/public-transit-fleet-operations-excel-claude-MCP" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/public-transit-fleet-operations-excel-claude-MCP/main/transport_transaction_dashboard.png" width="400" alt="Public Transit Dashboard Overview" /></a></td>
+    <td align="center"><a href="https://github.com/ravinder0710/public-transit-fleet-operations-excel-claude-MCP" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/public-transit-fleet-operations-excel_pipeline.png" width="400" alt="Public Transit Data Architecture Pipeline" /></a></td>
+  </tr>
+</table>
+
+---
+
+### 6. ☕ Coffee Shop Sales & Market Expansion Intelligence
+🔗 **Repository**: <a href="https://github.com/ravinder0710/coffee-shop-sales-sql-powerbi" target="_blank" rel="noopener noreferrer"><b>coffee-shop-sales-sql-powerbi</b></a>  
+🛠️ **Tech Stack**: `PostgreSQL` · `MySQL` · `Power BI` · `DAX Time Intelligence`  
+🚨 **Proactive Problem Detection**: Exposed peak-window staffing bottlenecks (45% of daily volume jammed into 7–10 AM) and capital expansion risk from blindly selecting high-rent cities over high unit-economics markets.  
+🤖 **Automated Decision-Support Workflow**: Engineered a 10-query SQL ranking & rent-efficiency engine (`CTEs`, `DENSE_RANK()`, `LAG()`) paired with custom Power BI calendar/hourly tooltips for automated labor shift & site scoring.  
+💰 **Measured Business ROI**: De-risked retail capital allocation across 14 metro markets by isolating top-3 ROI cities (**Pune: ₹15.3K rent efficiency, Delhi: 7.7M consumers, Jaipur: ₹156 rent/buyer**) and re-balancing 149,116 POS shifts (**+31.8% MoM May revenue surge**).  
+📊 **Core Project KPIs**: `149,116 POS Transactions` · `14 Metro Markets Scored` · `Top 3 ROI Cities (Pune, Delhi, Jaipur)` · `45% Morning Peak Concentration`
+
+<table>
+  <tr>
+    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/ravinder0710/coffee-shop-sales-sql-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/coffee-shop-sales-sql-powerbi/main/assets/coffee_shop_sales_dashboard.png" width="400" alt="Coffee Shop Dashboard Overview" /></a></td>
+    <td align="center"><a href="https://github.com/ravinder0710/coffee-shop-sales-sql-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/coffee-shop-sales-sql-powerbi_pipeline.png" width="400" alt="Coffee Shop Data Architecture Pipeline" /></a></td>
+  </tr>
+</table>
+
+---
+
+### 7. 📉 Customer Churn Behavioral Analytics & Retention Engine
+🔗 **Repository**: <a href="https://github.com/ravinder0710/customer-churn-analysis-python" target="_blank" rel="noopener noreferrer"><b>customer-churn-analysis-python</b></a>  
+🛠️ **Tech Stack**: `Python (Pandas, NumPy, Seaborn, Matplotlib)` · `Exploratory Data Analysis`  
+🚨 **Proactive Problem Detection**: Audited 10,000 subscribers and refuted false assumptions (`0.00` correlation with support escalations), pinning down the true attrition cliff in early tenure cohorts (`<12 months`) and isolating **2,727 High-Risk Score (70+) accounts**.  
+🤖 **Automated Decision-Support Workflow**: Built an automated Python ingestion, missing-value imputation, and vectorized risk-scoring pipeline (`tenure_group`, `churn_risk` flags) joining 3 relational workbooks without row-explosion data leakage.  
+💰 **Measured Business ROI**: Quantified **$73,267.54 Monthly Recurring Revenue ($879K+ Annualized MRR) at risk** across the 27.27% churn cohort, enabling targeted Month 1–12 onboarding retention triggers before cancellation occurs.  
+📊 **Core Project KPIs**: `10,000 Subscriber Cohort` · `27.27% Churn Rate Isolated` · `$73,267.54/mo MRR at Risk` · `2,727 High-Risk Accounts Flagged`
+
+<table>
+  <tr>
+    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/ravinder0710/customer-churn-analysis-python" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/customer-churn-analysis-python/main/customer_distribution_by_churn_risk.png" width="400" alt="Customer Churn Risk Overview" /></a></td>
+    <td align="center"><a href="https://github.com/ravinder0710/customer-churn-analysis-python" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/customer-churn-analysis-python_pipeline.png" width="400" alt="Customer Churn Data Architecture Pipeline" /></a></td>
+  </tr>
+</table>
+
+---
+
+### 8. 📱 Meta Ad Campaign Performance & Marketing Intelligence
+🔗 **Repository**: <a href="https://github.com/ravinder0710/meta-ad-campaign-performance-powerbi" target="_blank" rel="noopener noreferrer"><b>meta-ad-campaign-performance-powerbi</b></a>  
+🛠️ **Tech Stack**: `Power BI` · `DAX Parameterization` · `PostgreSQL` · `Snowflake Schema`  
+🚨 **Proactive Problem Detection**: Isolated ad-spend waste and mid-funnel creative drop-off across **$2.54M marketing budget** — catching static Image creative conversion leakage (3.95% CVR) versus high-efficiency formats.  
+🤖 **Automated Decision-Support Workflow**: Engineered a 5-table Snowflake dimensional model (`400,000 ad events`) driven by live **DAX Field Parameters**, dynamic chart titles, and SQL verification views so media buyers switch funnel diagnostics with one click.  
+💰 **Measured Business ROI**: Audited 339.8K impressions & 2,031 conversions, proving **Instagram Stories delivered 5.69% CVR (44% more efficient than static Feeds)** and guiding budget reallocation into peak 7–9 AM / 7–10 PM commuter windows.  
+📊 **Core Project KPIs**: `400,000 Ad Interaction Events` · `$2.54M Ad Spend Audited` · `11.79% Funnel CTR` · `5.69% Stories CVR Leader` · `Dynamic Field Parameters`
+
+<table>
+  <tr>
+    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/ravinder0710/meta-ad-campaign-performance-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/meta-ad-campaign-performance-powerbi/main/assets/meta_ad_facebook_dashboard.png" width="400" alt="Meta Ad Facebook Overview" /></a></td>
+    <td align="center"><a href="https://github.com/ravinder0710/meta-ad-campaign-performance-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/meta-ad-campaign-performance-powerbi_pipeline.png" width="400" alt="Meta Ad Data Architecture Pipeline" /></a></td>
+  </tr>
+</table>
+
+---
+
+### 9. 🍽️ Emperor Cuisine Restaurant Enterprise BI Platform
+🔗 **Repository**: <a href="https://github.com/ravinder0710/emperor-restaurant-analytics-powerbi" target="_blank" rel="noopener noreferrer"><b>emperor-restaurant-analytics-powerbi</b></a>  
+🛠️ **Tech Stack**: `Power BI (24 Pages)` · `Star Schema (11 Dims + 12 Facts)` · `DAX` · `AI Sentiment`  
+🚨 **Proactive Problem Detection**: Flagged margin-diluting promotions (RM3 Dim Sum leakage), >RM92K dormant Gold-tier wallet liabilities, Cheras branch complaint spikes across 3,703 NLP-scored reviews, and unutilized weekday booking slots.  
+🤖 **Automated Decision-Support Workflow**: Engineered a unified **24-page enterprise Star Schema (11 Dimensions + 12 Fact tables)** integrating conversational AI customer service telemetry (**16,500 AI chats @ 78.3% auto-resolution**) with a **Prioritized Management Action Plan**.  
+💰 **Measured Business ROI**: Propelled **RM20.69M revenue (103.5% vs RM20M board quota)** across 5 outlets and delivered a quantified **RM799,562 Management Revenue Recovery Roadmap** alongside RM3.64M staff upsell tracking.  
+📊 **Core Project KPIs**: `45,000 Dining Bills` · `RM20.69M Sales (103.5% Target)` · `78.3% AI Auto-Resolution` · `RM799,562 Revenue Recovery Plan`
+
+<table>
+  <tr>
+    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/ravinder0710/emperor-restaurant-analytics-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/emperor-restaurant-analytics-powerbi/main/page_01_overview.png" width="400" alt="Emperor Cuisine Overview" /></a></td>
+    <td align="center"><a href="https://github.com/ravinder0710/emperor-restaurant-analytics-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/emperor-restaurant-analytics-powerbi_pipeline.png" width="400" alt="Emperor Restaurant Data Architecture Pipeline" /></a></td>
+  </tr>
+</table>
+
+---
+
+### 10. 👥 HR Workforce Intelligence & Decision Support Dashboard
+🔗 **Repository**: <a href="https://github.com/ravinder0710/hr-workforce-intelligence-powerbi" target="_blank" rel="noopener noreferrer"><b>hr-workforce-intelligence-powerbi</b></a>  
+🛠️ **Tech Stack**: `Power BI (6 Pages)` · `Power Query` · `DAX` · `Rule-Based Decision Support`  
+🚨 **Proactive Problem Detection**: Isolated systemic attrition cliffs (16.82% exits across 2,925 employees) driven by stagnant 10–15 yr promotion cycles and high-burnout R&D / early-tenure cohorts before regrettable talent loss occurred.  
+🤖 **Automated Decision-Support Workflow**: Engineered an automated **DAX Rule-Based HR Screening Engine** (`Pages 4–6`) evaluating 35 employee attributes to auto-flag **144 Promotion Review candidates** and **234 Retrenchment Review candidates** with full governance transparency.  
+💰 **Measured Business ROI**: Compressed HR talent council evaluation cycles by **>60%** and built structured retention interventions safeguarding institutional knowledge & replacement overhead.  
+📊 **Core Project KPIs**: `2,925 Headcount` · `16.82% Attrition Diagnosed` · `144 Promotion-Ready Auto-Flagged` · `234 Restructuring Reviews` · `>60% Faster HR Triage`
+
+<table>
+  <tr>
+    <td width="50%" align="center"><b>📊 Interactive Dashboards (Page 1 Demographics & Page 4 Decision Grid)</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/hr-workforce-intelligence-powerbi" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/hr-workforce-intelligence-powerbi/main/hr_dashboard_page_1.png" width="400" alt="HR Workforce Demographics (Page 1)" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/ravinder0710/hr-workforce-intelligence-powerbi" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/hr-workforce-intelligence-powerbi/main/hr_dashboard_page_4.png" width="400" alt="HR Retrenchment & Promotion Decision Grid (Page 4)" />
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/hr-workforce-intelligence-powerbi" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/hr-workforce-intelligence-powerbi_pipeline.png" width="400" alt="HR Workforce Data Architecture Pipeline" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 11. 🏥 Healthcare Provider Analytics & Revenue Cycle Management (RCM) Suite
+🔗 **Repository**: <a href="https://github.com/ravinder0710/healthcare-provider-analytics-powerbi" target="_blank" rel="noopener noreferrer"><b>healthcare-provider-analytics-powerbi</b></a>  
+🛠️ **Tech Stack**: `Power BI (Dual Theme)` · `Advanced DAX` · `Star/Snowflake Schema` · `SQL Views` · `Field Parameters`  
+🚨 **Proactive Problem Detection**: Surfaced uncollected hospital billing gaps — exposing **£1.13M (33.6%) patient out-of-pocket liability leakage**, length-of-stay (LOS) bed bottlenecks, and concentrated dependency (`55.4% revenue`) on just 2 imaging procedures (X-Ray & CT Scan).  
+🤖 **Automated Decision-Support Workflow**: Architected an **8-entity Star/Snowflake clinical model** using active/inactive `USERELATIONSHIP()` date roles, dynamic `SUMX` bed-charge iterators, and runtime DAX Field Parameters in a WCAG-compliant Light/Dark cockpit.  
+💰 **Measured Business ROI**: Reconciled **£3.36M gross hospital billing** across 5,000 patient visits (**£2.23M / 66.4% payor settled**), equipping revenue controllers with instant denial & LOS bed-utilization visibility.  
+📊 **Core Project KPIs**: `5,000 Encounters` · `£3.36M Billing Reconciled` · `£2.23M Insurance Settled` · `£1.13M Self-Pay Risk Isolated` · `Dynamic Field Parameters`
+
+<table>
+  <tr>
+    <td width="50%" align="center"><b>📊 Interactive Dashboards (Light & Dark Executive Themes)</b></td>
+    <td width="50%" align="center"><b>🏗️ Semantic Data Model & Architecture</b></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/healthcare-provider-analytics-powerbi" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/healthcare-provider-analytics-powerbi/main/screenshots/healthcare_dashboard_light.png" width="400" alt="Healthcare Provider Dashboard (Light Mode)" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/ravinder0710/healthcare-provider-analytics-powerbi" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/healthcare-provider-analytics-powerbi/main/screenshots/healthcare_dashboard_dark.png" width="400" alt="Healthcare Provider Dashboard (Dark Mode)" />
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/healthcare-provider-analytics-powerbi" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/healthcare-provider-analytics-powerbi_pipeline.png" width="400" alt="Healthcare Data Architecture Pipeline" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 📫 Connect With Me
-- 🌐 **Portfolio:** [ravinder0710.github.io](https://ravinder0710.github.io)
-- 💼 **LinkedIn:** [linkedin.com/in/ravinder-gupta-da](https://www.linkedin.com/in/ravinder-gupta-da)
-- 📧 **Email:** [iamravindergupta17@gmail.com](mailto:iamravindergupta17@gmail.com)
-- 📍 **Location:** Gurugram (Delhi-NCR), India
+* **Live Web Portfolio**: <a href="https://ravinder0710.github.io" target="_blank" rel="noopener noreferrer"><b>ravinder0710.github.io</b></a>
+* **Email**: <a href="mailto:iamravindergupta17@gmail.com">iamravindergupta17@gmail.com</a>
+* **GitHub**: <a href="https://github.com/ravinder0710" target="_blank" rel="noopener noreferrer"><b>github.com/ravinder0710</b></a>
+* **LinkedIn**: <a href="https://www.linkedin.com/in/ravinder-gupta-da" target="_blank" rel="noopener noreferrer"><b>linkedin.com/in/ravinder-gupta-da</b></a>
+* **Location**: Gurugram (Delhi-NCR), India
