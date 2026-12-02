@@ -1,4 +1,4 @@
-# Hi, I'm Ravinder Gupta 👋
+# Hi, I'm Ravinder Gupta
 ### Data Analyst | BI & Business Analyst | SQL · Power BI · Python · Advanced Excel · Tableau
 
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-ravinder0710.github.io-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ravinder0710.github.io)
