@@ -86,8 +86,8 @@
 
 ### 🤖 AI-Powered Analytics, MCP Automation & Dev Tools
 ![AI-Powered Analytics](https://img.shields.io/badge/AI--Powered%20Analytics-6D28D9?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAybDIuNCA3LjJMMjIgMTJsLTcuNiAyLjhMMTIgMjJsLTIuNC03LjJMMiAxMmw3LjYtMi44TDEyIDJ6Ii8%2BPC9zdmc%2B&logoColor=white)
-![Microsoft Power BI MCP](https://img.shields.io/badge/Microsoft%20Power%20BI%20MCP-F2C811?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iYmxhY2siPjxyZWN0IHg9IjMiIHk9IjEzIiB3aWR0aD0iNCIgaGVpZ2h0PSI4IiByeD0iMSIvPjxyZWN0IHg9IjEwIiB5PSI4IiB3aWR0aD0iNCIgaGVpZ2h0PSIxMyIgcng9IjEiLz48cmVjdCB4PSIxNyIgeT0iMyIgd2lkdGg9IjQiIGhlaWdodD0iMTgiIHJ4PSIxIi8%2BPC9zdmc%2B&logoColor=black)
-![Excel MCP Server](https://img.shields.io/badge/Excel%20MCP%20Server-217346?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00IDNoMTZhMSAxIDAgMCAxIDEgMXYxNmExIDEgMCAwIDEtMSAxSDRhMSAxIDAgMCAxLTEtMVY0YTEgMSAwIDAgMSAxLTF6bTQuMiA1bDIuOCA0LTIuOCA0aDIuM2wxLjctMi42TDEzLjkgMTZoMi4zbC0yLjgtNCAyLjgtNGgtMi4zbC0xLjcgMi42TDEwLjUgOEg4LjJ6Ii8%2BPC9zdmc%2B&logoColor=white)
+![Microsoft Power BI MCP via VS Code through Claude](https://img.shields.io/badge/Microsoft%20Power%20BI%20MCP%20via%20VS%20Code%20through%20Claude-F2C811?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iYmxhY2siPjxyZWN0IHg9IjMiIHk9IjEzIiB3aWR0aD0iNCIgaGVpZ2h0PSI4IiByeD0iMSIvPjxyZWN0IHg9IjEwIiB5PSI4IiB3aWR0aD0iNCIgaGVpZ2h0PSIxMyIgcng9IjEiLz48cmVjdCB4PSIxNyIgeT0iMyIgd2lkdGg9IjQiIGhlaWdodD0iMTgiIHJ4PSIxIi8%2BPC9zdmc%2B&logoColor=black)
+![Microsoft Excel MCP via VS Code through Claude](https://img.shields.io/badge/Microsoft%20Excel%20MCP%20via%20VS%20Code%20through%20Claude-217346?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00IDNoMTZhMSAxIDAgMCAxIDEgMXYxNmExIDEgMCAwIDEtMSAxSDRhMSAxIDAgMCAxLTEtMVY0YTEgMSAwIDAgMSAxLTF6bTQuMiA1bDIuOCA0LTIuOCA0aDIuM2wxLjctMi42TDEzLjkgMTZoMi4zbC0yLjgtNCAyLjgtNGgtMi4zbC0xLjcgMi42TDEwLjUgOEg4LjJ6Ii8%2BPC9zdmc%2B&logoColor=white)
 ![n8n Automation](https://img.shields.io/badge/n8n%20Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Claude AI](https://img.shields.io/badge/Claude%20AI-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
 ![ChatGPT ADA](https://img.shields.io/badge/ChatGPT%20ADA-10A37F?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAybDIuNCA3LjJMMjIgMTJsLTcuNiAyLjhMMTIgMjJsLTIuNC03LjJMMiAxMmw3LjYtMi44TDEyIDJ6Ii8%2BPC9zdmc%2B&logoColor=white)
@@ -211,9 +211,9 @@
 
 ### 2. 🛡️ Financial Fraud Behavioral Risk & Anomaly Intelligence
 🔗 **Repository**: <a href="https://github.com/ravinder0710/fraud-intelligence-dashboard-powerbi-claude-MCP" target="_blank" rel="noopener noreferrer"><b>fraud-intelligence-dashboard-powerbi-claude-MCP</b></a>  
-🛠️ **Tech Stack**: `Power BI` · `FastMCP (Claude AI Server)` · `DAX` · `Forensic Behavioral Modeling`  
+🛠️ **Tech Stack**: `Power BI` · `Microsoft Power BI MCP via VS Code through Claude` · `DAX` · `Forensic Behavioral Modeling`  
 🚨 **Proactive Problem Detection**: Detected high-velocity fraud vectors in real time — flagging **10.2× risk uplift on foreign IP logins (24.8% fraud)**, **6.6× uplift on 3+ failed logins**, and **3.6× uplift on first-time beneficiaries** across 37,901 transactions.  
-🤖 **Automated Decision-Support Workflow**: Engineered an autonomous **Power BI FastMCP + Claude AI surveillance copilot** with zero credential leakage to audit semantic models programmatically and convert anomalies into **P1/P2/P3 hard control rules** (step-up MFA, cooling periods, velocity caps).  
+🤖 **Automated Decision-Support Workflow**: Engineered an autonomous **Microsoft Power BI MCP via VS Code through Claude surveillance copilot** with zero credential leakage to audit semantic models programmatically and convert anomalies into **P1/P2/P3 hard control rules** (step-up MFA, cooling periods, velocity caps).  
 💰 **Measured Business ROI**: Audited **₦784M payment volume**, flagged **924 compromised events (₦19.0M direct exposure)** with a **+44.4-pt fraud risk score separation (92.7 vs 48.3)**, compressing analyst triage from hours to seconds.  
 📊 **Core Project KPIs**: `37,901 Highbridge Logs` · `924 Confirmed Fraud Cases` · `₦19.0M Compromised Volume` · `2.44% Fraud Incident Rate` · `10.2x Foreign IP Risk Uplift`
 
@@ -294,9 +294,9 @@
 
 ### 5. 🚌 Public Transit & Fleet Operations Intelligence Dashboard
 🔗 **Repository**: <a href="https://github.com/ravinder0710/public-transit-fleet-operations-excel-claude-MCP" target="_blank" rel="noopener noreferrer"><b>public-transit-fleet-operations-excel-claude-MCP</b></a>  
-🛠️ **Tech Stack**: `Microsoft Excel` · `Power Pivot` · `DAX` · `Claude AI FastMCP` · `Power Query`  
+🛠️ **Tech Stack**: `Microsoft Excel` · `Power Pivot` · `DAX` · `Microsoft Excel MCP via VS Code through Claude` · `Power Query`  
 🚨 **Proactive Problem Detection**: Automatically flagged severe fleet misallocation across 6,587 journeys — isolating **29 over-utilized buses (≥90% rush-hour overcrowding)** alongside **19 under-utilized buses (<50% load)** wasting fuel & asset capacity.  
-🤖 **Automated Decision-Support Workflow**: Built an **AI-augmented FastMCP + Claude bridge** linked directly to an Excel Power Pivot Star Schema (`Dim_buses`, `Dim_routes`) to run automated load-factor checks and output fleet dispatch reallocation plans.  
+🤖 **Automated Decision-Support Workflow**: Built an **Microsoft Excel MCP via VS Code through Claude bridge** linked directly to an Excel Power Pivot Star Schema (`Dim_buses`, `Dim_routes`) to run automated load-factor checks and output fleet dispatch reallocation plans.  
 💰 **Measured Business ROI**: Delivered schedule-rebalancing blueprints redistributing capacity from low-density lines (`South Line: 185 riders`) to trunk corridors (`East-West Express: 1,322 riders`), reducing wait spikes without purchasing additional buses.  
 📊 **Core Project KPIs**: `6,587 Transit Trips` · `35% Over-Utilized Fleet Flagged` · `23% Slack Capacity Reclaimed` · `East-West Express Trunk Corridor` · `AI FastMCP Bridge`
 
