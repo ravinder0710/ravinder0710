@@ -180,7 +180,7 @@
 🔗 **Repository**: <a href="https://github.com/ravinder0710/bank-loan-analysis-sql-powerbi-python" target="_blank" rel="noopener noreferrer"><b>bank-loan-analysis-sql-powerbi-python</b></a>  
 🛠️ **Tech Stack**: `MySQL` · `Power BI` · `Python (Pandas, Seaborn)` · `DAX`  
 🚨 **Proactive Problem Detection**: Surfaced silent DTI exposure and high-default risk clustering across Grades E–G and Charged-Off tranches (**13.82% bad loan ratio / $28.25M unrecovered capital write-off**) before delinquent cohorts eroded institutional liquidity.  
-🤖 **Automated Decision-Support Workflow**: Engineered a **"SQL-First Single Source of Truth"** reconciliation engine (37 automated MySQL CTEs & window queries) coupled with Power BI risk stratification rules triggering automated Good vs. Bad loan segmentation.  
+⚙️ **Analytical & Decision-Support Workflow**: Engineered a **"SQL-First Single Source of Truth"** reconciliation engine (37 custom-authored MySQL CTEs & window queries) coupled with Power BI risk stratification rules enforcing Good vs. Bad loan segmentation.  
 💰 **Measured Business ROI**: Reconciled **$435.76M disbursed capital against $473.07M collections** with 0 balance mismatch, isolated **+$65.56M healthy capital surplus**, and benchmarked default recovery (**56.9%**) for immediate underwriting reserve adjustments.  
 📊 **Core Project KPIs**: `38,576 Loan Records` · `$435.8M Disbursed` · `$473.1M Collected` · `86.2% Good Loan Surplus` · `13.8% Bad Loan Ratio` · `56.9% Recovery Benchmark`
 
@@ -246,7 +246,7 @@
 🔗 **Repository**: <a href="https://github.com/ravinder0710/personal-financial-analytics-powerbi" target="_blank" rel="noopener noreferrer"><b>personal-financial-analytics-powerbi</b></a>  
 🛠️ **Tech Stack**: `Power BI` · `DAX Time Intelligence` · `Power Query` · `Dynamic SVG Visuals`  
 🚨 **Proactive Problem Detection**: Flagged silent discretionary lifestyle creep (**51% "Want" allocation totaling $653.8K**) and member-level savings deficits falling beneath the 30% financial solvency guardrail.  
-🤖 **Automated Decision-Support Workflow**: Built an automated budget threshold engine using DAX Time Intelligence (`MTD`, `YTD`, `YoY`) and dynamic SVG progress gauges to continuously trigger overspend alerts and reallocate cash flows.  
+⚙️ **Analytical & Decision-Support Workflow**: Built a dynamic budget threshold engine using DAX Time Intelligence (`MTD`, `YTD`, `YoY`) and custom SVG progress gauges to flag overspend alerts and reallocate cash flows.  
 💰 **Measured Business ROI**: Reconciled **$1.82M inflow against $1.28M outflow**, driving a **+45.08% YoY net surplus surge** and lifting household savings velocity from **24.98% to 33.86% (+8.88% pts)** in 2024.  
 📊 **Core Project KPIs**: `2,216 Household Entries` · `$1.82M Total Inflow` · `$1.28M Total Outflow` · `29.57% Cumulative Savings Rate` · `33.86% 2024 Savings Benchmark`
 
@@ -267,7 +267,7 @@
 🔗 **Repository**: <a href="https://github.com/ravinder0710/adventure-works-sales-profit-excel" target="_blank" rel="noopener noreferrer"><b>adventure-works-sales-profit-excel</b></a>  
 🛠️ **Tech Stack**: `Microsoft Excel (Power Pivot)` · `Power Query` · `DAX (xVelocity Engine)`  
 🚨 **Proactive Problem Detection**: Uncovered a severe silent inventory capital trap — isolating **448 of 606 catalog SKUs (73.9%) as completely unsold dead inventory** draining warehouse carrying capital, while detecting 95.43% profit dependency on >$150 tiers.  
-🤖 **Automated Decision-Support Workflow**: Replaced brittle manual VLOOKUP spreadsheets with a normalized Star Schema (`xVelocity` in-memory engine) and automated DAX catalog-audit measures (`[All Products] - [Sold Products]`) for instant SKU rationalization.  
+⚙️ **Analytical & Decision-Support Workflow**: Replaced brittle manual VLOOKUP spreadsheets with a normalized Star Schema (`xVelocity` in-memory engine) and automated DAX catalog-audit measures (`[All Products] - [Sold Products]`) for instant SKU rationalization.  
 💰 **Measured Business ROI**: Modeled **$307.09M revenue & $126.29M operating profit (41.1% margin)** across 60,400 orders, pinpointing **$67.65M (53.56%) profit concentration** in the 50+ cohort to realign marketing ROI & liquidate 448 dead SKUs.  
 📊 **Core Project KPIs**: `60,400 Orders` · `$307.09M Total Revenue` · `$126.29M Operating Profit` · `41.1% Profit Margin` · `73.9% Dead Inventory Flagged`
 
@@ -317,7 +317,7 @@
 🔗 **Repository**: <a href="https://github.com/ravinder0710/coffee-shop-sales-sql-powerbi" target="_blank" rel="noopener noreferrer"><b>coffee-shop-sales-sql-powerbi</b></a>  
 🛠️ **Tech Stack**: `PostgreSQL` · `MySQL` · `Power BI` · `DAX Time Intelligence`  
 🚨 **Proactive Problem Detection**: Exposed peak-window staffing bottlenecks (45% of daily volume jammed into 7–10 AM) and capital expansion risk from blindly selecting high-rent cities over high unit-economics markets.  
-🤖 **Automated Decision-Support Workflow**: Engineered a 10-query SQL ranking & rent-efficiency engine (`CTEs`, `DENSE_RANK()`, `LAG()`) paired with custom Power BI calendar/hourly tooltips for automated labor shift & site scoring.  
+⚙️ **Analytical & Decision-Support Workflow**: Engineered a 10-query SQL ranking & rent-efficiency engine (`CTEs`, `DENSE_RANK()`, `LAG()`) paired with custom Power BI calendar/hourly tooltips for automated labor shift & site scoring.  
 💰 **Measured Business ROI**: De-risked retail capital allocation across 14 metro markets by isolating top-3 ROI cities (**Pune: ₹15.3K rent efficiency, Delhi: 7.7M consumers, Jaipur: ₹156 rent/buyer**) and re-balancing 149,116 POS shifts (**+31.8% MoM May revenue surge**).  
 📊 **Core Project KPIs**: `149,116 POS Transactions` · `14 Metro Markets Scored` · `Top 3 ROI Cities (Pune, Delhi, Jaipur)` · `45% Morning Peak Concentration`
 
@@ -338,7 +338,7 @@
 🔗 **Repository**: <a href="https://github.com/ravinder0710/customer-churn-analysis-python" target="_blank" rel="noopener noreferrer"><b>customer-churn-analysis-python</b></a>  
 🛠️ **Tech Stack**: `Python (Pandas, NumPy, Seaborn, Matplotlib)` · `Exploratory Data Analysis`  
 🚨 **Proactive Problem Detection**: Audited 10,000 subscribers and refuted false assumptions (`0.00` correlation with support escalations), pinning down the true attrition cliff in early tenure cohorts (`<12 months`) and isolating **2,727 High-Risk Score (70+) accounts**.  
-🤖 **Automated Decision-Support Workflow**: Built an automated Python ingestion, missing-value imputation, and vectorized risk-scoring pipeline (`tenure_group`, `churn_risk` flags) joining 3 relational workbooks without row-explosion data leakage.  
+⚙️ **Analytical & Decision-Support Workflow**: Built a reproducible Python ingestion, missing-value imputation, and vectorized risk-scoring pipeline (`tenure_group`, `churn_risk` flags) joining 3 relational workbooks without row-explosion data leakage.  
 💰 **Measured Business ROI**: Quantified **$73,267.54 Monthly Recurring Revenue ($879K+ Annualized MRR) at risk** across the 27.27% churn cohort, enabling targeted Month 1–12 onboarding retention triggers before cancellation occurs.  
 📊 **Core Project KPIs**: `10,000 Subscriber Cohort` · `27.27% Churn Rate Isolated` · `$73,267.54/mo MRR at Risk` · `2,727 High-Risk Accounts Flagged`
 
@@ -359,7 +359,7 @@
 🔗 **Repository**: <a href="https://github.com/ravinder0710/meta-ad-campaign-performance-powerbi" target="_blank" rel="noopener noreferrer"><b>meta-ad-campaign-performance-powerbi</b></a>  
 🛠️ **Tech Stack**: `Power BI` · `DAX Parameterization` · `PostgreSQL` · `Snowflake Schema`  
 🚨 **Proactive Problem Detection**: Isolated ad-spend waste and mid-funnel creative drop-off across **$2.54M marketing budget** — catching static Image creative conversion leakage (3.95% CVR) versus high-efficiency formats.  
-🤖 **Automated Decision-Support Workflow**: Engineered a 5-table Snowflake dimensional model (`400,000 ad events`) driven by live **DAX Field Parameters**, dynamic chart titles, and SQL verification views so media buyers switch funnel diagnostics with one click.  
+⚙️ **Analytical & Decision-Support Workflow**: Engineered a 5-table Snowflake dimensional model (`400,000 ad events`) driven by live **DAX Field Parameters**, dynamic chart titles, and SQL verification views so media buyers switch funnel diagnostics with one click.  
 💰 **Measured Business ROI**: Audited 339.8K impressions & 2,031 conversions, proving **Instagram Stories delivered 5.69% CVR (44% more efficient than static Feeds)** and guiding budget reallocation into peak 7–9 AM / 7–10 PM commuter windows.  
 📊 **Core Project KPIs**: `400,000 Ad Interaction Events` · `$2.54M Ad Spend Audited` · `11.79% Funnel CTR` · `5.69% Stories CVR Leader` · `Dynamic Field Parameters`
 
@@ -380,7 +380,7 @@
 🔗 **Repository**: <a href="https://github.com/ravinder0710/emperor-restaurant-analytics-powerbi" target="_blank" rel="noopener noreferrer"><b>emperor-restaurant-analytics-powerbi</b></a>  
 🛠️ **Tech Stack**: `Power BI (24 Pages)` · `Star Schema (11 Dims + 12 Facts)` · `DAX` · `AI Sentiment`  
 🚨 **Proactive Problem Detection**: Flagged margin-diluting promotions (RM3 Dim Sum leakage), >RM92K dormant Gold-tier wallet liabilities, Cheras branch complaint spikes across 3,703 NLP-scored reviews, and unutilized weekday booking slots.  
-🤖 **Automated Decision-Support Workflow**: Engineered a unified **24-page enterprise Star Schema (11 Dimensions + 12 Fact tables)** integrating conversational AI customer service telemetry (**16,500 AI chats @ 78.3% auto-resolution**) with a **Prioritized Management Action Plan**.  
+⚙️ **Analytical & Decision-Support Workflow**: Engineered a unified **24-page enterprise Star Schema (11 Dimensions + 12 Fact tables)** integrating conversational AI customer service telemetry (**16,500 AI chats @ 78.3% auto-resolution**) with a **Prioritized Management Action Plan**.  
 💰 **Measured Business ROI**: Propelled **RM20.69M revenue (103.5% vs RM20M board quota)** across 5 outlets and delivered a quantified **RM799,562 Management Revenue Recovery Roadmap** alongside RM3.64M staff upsell tracking.  
 📊 **Core Project KPIs**: `45,000 Dining Bills` · `RM20.69M Sales (103.5% Target)` · `78.3% AI Auto-Resolution` · `RM799,562 Revenue Recovery Plan`
 
@@ -401,7 +401,7 @@
 🔗 **Repository**: <a href="https://github.com/ravinder0710/hr-workforce-intelligence-powerbi" target="_blank" rel="noopener noreferrer"><b>hr-workforce-intelligence-powerbi</b></a>  
 🛠️ **Tech Stack**: `Power BI (6 Pages)` · `Power Query` · `DAX` · `Rule-Based Decision Support`  
 🚨 **Proactive Problem Detection**: Isolated systemic attrition cliffs (16.82% exits across 2,925 employees) driven by stagnant 10–15 yr promotion cycles and high-burnout R&D / early-tenure cohorts before regrettable talent loss occurred.  
-🤖 **Automated Decision-Support Workflow**: Engineered an automated **DAX Rule-Based HR Screening Engine** (`Pages 4–6`) evaluating 35 employee attributes to auto-flag **144 Promotion Review candidates** and **234 Retrenchment Review candidates** with full governance transparency.  
+⚙️ **Analytical & Decision-Support Workflow**: Engineered a **DAX Rule-Based HR Screening Engine** (`Pages 4–6`) evaluating 35 employee attributes to flag **144 Promotion Review candidates** and **234 Retrenchment Review candidates** with full governance transparency.  
 💰 **Measured Business ROI**: Compressed HR talent council evaluation cycles by **>60%** and built structured retention interventions safeguarding institutional knowledge & replacement overhead.  
 📊 **Core Project KPIs**: `2,925 Headcount` · `16.82% Attrition Diagnosed` · `144 Promotion-Ready Auto-Flagged` · `234 Restructuring Reviews` · `>60% Faster HR Triage`
 
@@ -434,7 +434,7 @@
 🔗 **Repository**: <a href="https://github.com/ravinder0710/healthcare-provider-analytics-powerbi" target="_blank" rel="noopener noreferrer"><b>healthcare-provider-analytics-powerbi</b></a>  
 🛠️ **Tech Stack**: `Power BI (Dual Theme)` · `Advanced DAX` · `Star/Snowflake Schema` · `SQL Views` · `Field Parameters`  
 🚨 **Proactive Problem Detection**: Surfaced uncollected hospital billing gaps — exposing **£1.13M (33.6%) patient out-of-pocket liability leakage**, length-of-stay (LOS) bed bottlenecks, and concentrated dependency (`55.4% revenue`) on just 2 imaging procedures (X-Ray & CT Scan).  
-🤖 **Automated Decision-Support Workflow**: Architected an **8-entity Star/Snowflake clinical model** using active/inactive `USERELATIONSHIP()` date roles, dynamic `SUMX` bed-charge iterators, and runtime DAX Field Parameters in a WCAG-compliant Light/Dark cockpit.  
+⚙️ **Analytical & Decision-Support Workflow**: Architected an **8-entity Star/Snowflake clinical model** using active/inactive `USERELATIONSHIP()` date roles, dynamic `SUMX` bed-charge iterators, and runtime DAX Field Parameters in a WCAG-compliant Light/Dark cockpit.  
 💰 **Measured Business ROI**: Reconciled **£3.36M gross hospital billing** across 5,000 patient visits (**£2.23M / 66.4% payor settled**), equipping revenue controllers with instant denial & LOS bed-utilization visibility.  
 📊 **Core Project KPIs**: `5,000 Encounters` · `£3.36M Billing Reconciled` · `£2.23M Insurance Settled` · `£1.13M Self-Pay Risk Isolated` · `Dynamic Field Parameters`
 
