@@ -22,53 +22,77 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-
-- **Core SQL:** Joins, CTEs, Window Functions, Subqueries, Aggregations
-- **Engineering & Quality:** Data Extraction, Data Reconciliation, Query Optimization
+![Joins](https://img.shields.io/badge/Joins-1E3A8A?style=for-the-badge)
+![CTEs](https://img.shields.io/badge/CTEs-1D4ED8?style=for-the-badge)
+![Window Functions](https://img.shields.io/badge/Window_Functions-2563EB?style=for-the-badge)
+![Subqueries](https://img.shields.io/badge/Subqueries-3B82F6?style=for-the-badge)
+![Aggregations](https://img.shields.io/badge/Aggregations-0F766E?style=for-the-badge)
+![Data Extraction](https://img.shields.io/badge/Data_Extraction-0D9488?style=for-the-badge)
+![Data Reconciliation](https://img.shields.io/badge/Data_Reconciliation-115E59?style=for-the-badge)
+![Query Optimization](https://img.shields.io/badge/Query_Optimization-1E293B?style=for-the-badge)
 
 ### 2. BI & Data Visualization
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX_Measures-FF8C00?style=for-the-badge)
+![DAX Measures](https://img.shields.io/badge/DAX_Measures-FF8C00?style=for-the-badge)
+![Star Schema](https://img.shields.io/badge/Star_Schema-00599C?style=for-the-badge)
+![Row-Level Security](https://img.shields.io/badge/Row--Level_Security-B45309?style=for-the-badge)
+![Drill-through](https://img.shields.io/badge/Drill--through-D97706?style=for-the-badge)
+![KPI Dashboards](https://img.shields.io/badge/KPI_Dashboards-0F766E?style=for-the-badge)
+![Bookmarks](https://img.shields.io/badge/Bookmarks-475569?style=for-the-badge)
+![Scheduled Refresh](https://img.shields.io/badge/Scheduled_Refresh-1E293B?style=for-the-badge)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-
-- **Power BI:** DAX Measures, Star Schema, Row-Level Security (RLS), Drill-through, KPI Dashboards, Bookmarks, Scheduled Refresh
-- **Tableau:** Interactive Executive Dashboards, KPI Scorecards, Cross-tool Metric Parity
 
 ### 3. Advanced Excel & Analytical Modeling
 ![Microsoft Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power Pivot](https://img.shields.io/badge/Power_Pivot-107C41?style=for-the-badge)
+![XLOOKUP](https://img.shields.io/badge/XLOOKUP-107C41?style=for-the-badge)
+![VLOOKUP](https://img.shields.io/badge/VLOOKUP-15803D?style=for-the-badge)
+![INDEX-MATCH](https://img.shields.io/badge/INDEX--MATCH-166534?style=for-the-badge)
+![Pivot Tables](https://img.shields.io/badge/Pivot_Tables-047857?style=for-the-badge)
 ![Power Query](https://img.shields.io/badge/Power_Query-008272?style=for-the-badge)
-![VBA](https://img.shields.io/badge/Macros_&_VBA-2B579A?style=for-the-badge)
-
-- **Formulas & Modeling:** XLOOKUP, VLOOKUP, INDEX-MATCH, Pivot Tables, Power Query, Power Pivot
-- **Automation & Dashboards:** Macros/VBA, Data Validation, Conditional Formatting, What-If Analysis, Interactive Excel Dashboards
+![Power Pivot](https://img.shields.io/badge/Power_Pivot-0F766E?style=for-the-badge)
+![Macros/VBA](https://img.shields.io/badge/Macros_%26_VBA-2B579A?style=for-the-badge)
+![Data Validation](https://img.shields.io/badge/Data_Validation-1D4ED8?style=for-the-badge)
+![Conditional Formatting](https://img.shields.io/badge/Conditional_Formatting-4338CA?style=for-the-badge)
+![What-If Analysis](https://img.shields.io/badge/What--If_Analysis-6D28D9?style=for-the-badge)
+![Excel Dashboards](https://img.shields.io/badge/Excel_Dashboards-065F46?style=for-the-badge)
 
 ### 4. Python & Data Analysis
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-- **Analysis & Automation:** Exploratory Data Analysis (EDA), Data Cleaning, Data Transformation, UAT-style Validation, Report Automation
+![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis_(EDA)-1E3A8A?style=for-the-badge)
+![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-0F766E?style=for-the-badge)
+![Data Transformation](https://img.shields.io/badge/Data_Transformation-0369A1?style=for-the-badge)
+![Report Automation](https://img.shields.io/badge/Report_Automation-334155?style=for-the-badge)
 
 ### 5. Data Modeling, ETL & Modern Data Stack
-![Star Schema](https://img.shields.io/badge/Star_&_Galaxy_Schema-1E293B?style=for-the-badge)
-![Snowflake](https://img.shields.io/badge/Snowflake_SQL-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt_(Models_&_Tests)-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![Medallion](https://img.shields.io/badge/Medallion_Architecture-B45309?style=for-the-badge)
-
-- **Dimensional Modeling:** Star Schema & Galaxy Schema, Fact and Dimension Tables, SCD Type 1 & 2
-- **Pipelines & Warehousing:** ETL Fundamentals, Data Quality Checks, Snowflake SQL Fundamentals, dbt (Models & Tests), Medallion Architecture
+![Star & Galaxy Schema](https://img.shields.io/badge/Star_%26_Galaxy_Schema-1E293B?style=for-the-badge)
+![Fact & Dimension Tables](https://img.shields.io/badge/Fact_%26_Dimension_Tables-334155?style=for-the-badge)
+![SCD Type 1 & 2](https://img.shields.io/badge/SCD_Type_1_%26_2-475569?style=for-the-badge)
+![ETL Fundamentals](https://img.shields.io/badge/ETL_Fundamentals-0F766E?style=for-the-badge)
+![Data Quality Checks](https://img.shields.io/badge/Data_Quality_Checks-047857?style=for-the-badge)
+![Snowflake SQL](https://img.shields.io/badge/Snowflake_SQL-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt_(Models_%26_Tests)-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![Medallion Architecture](https://img.shields.io/badge/Medallion_Architecture-B45309?style=for-the-badge)
 
 ### 6. Business Analysis & Stakeholder Delivery
-![Business Analysis](https://img.shields.io/badge/Business_Analysis-0F766E?style=for-the-badge)
-![Agile Scrum](https://img.shields.io/badge/Agile_%2F_Scrum-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![BPMN](https://img.shields.io/badge/BPMN_&_BRD%2FFRD-475569?style=for-the-badge)
-
-- **Analytical Diagnostics:** KPI & Executive Dashboards, Ad-hoc Analysis, Root Cause Analysis (RCA), Variance Analysis, Gap Analysis
-- **BA & Delivery Lifecycle:** Requirement Gathering, BRD/FRD, User Stories, UAT, Agile/Scrum, Jira, BPMN, Business Process Documentation, Stakeholder Management
+![KPI & Executive Dashboards](https://img.shields.io/badge/KPI_%26_Executive_Dashboards-0F766E?style=for-the-badge)
+![Ad-hoc Analysis](https://img.shields.io/badge/Ad--hoc_Analysis-1D4ED8?style=for-the-badge)
+![Root Cause Analysis](https://img.shields.io/badge/Root_Cause_Analysis_(RCA)-B91C1C?style=for-the-badge)
+![Variance Analysis](https://img.shields.io/badge/Variance_Analysis-9A3412?style=for-the-badge)
+![Gap Analysis](https://img.shields.io/badge/Gap_Analysis-B45309?style=for-the-badge)
+![Requirement Gathering](https://img.shields.io/badge/Requirement_Gathering-0369A1?style=for-the-badge)
+![BRD/FRD](https://img.shields.io/badge/BRD_%2F_FRD-1E3A8A?style=for-the-badge)
+![User Stories](https://img.shields.io/badge/User_Stories-4338CA?style=for-the-badge)
+![UAT](https://img.shields.io/badge/UAT-047857?style=for-the-badge)
+![Agile/Scrum](https://img.shields.io/badge/Agile_%2F_Scrum-0052CC?style=for-the-badge)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![BPMN](https://img.shields.io/badge/BPMN-475569?style=for-the-badge)
+![Business Process Documentation](https://img.shields.io/badge/Business_Process_Documentation-334155?style=for-the-badge)
+![Stakeholder Management](https://img.shields.io/badge/Stakeholder_Management-1E293B?style=for-the-badge)
 
 ---
 
