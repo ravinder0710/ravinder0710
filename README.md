@@ -176,7 +176,28 @@
 
 ---
 
-### 1. 🏦 Bank Loan Portfolio Risk & Liquidity Analytics
+### 1. 🍽️ Emperor Cuisine Restaurant Enterprise BI Platform
+🔗 **Repository**: <a href="https://github.com/ravinder0710/emperor-restaurant-analytics-powerbi" target="_blank" rel="noopener noreferrer"><b>emperor-restaurant-analytics-powerbi</b></a>  
+🛠️ **Tech Stack**: `Power BI (24 Pages)` · `Star Schema (11 Dims + 12 Facts)` · `DAX` · `AI Sentiment`  
+🚨 **Proactive Problem Detection**: Flagged margin-diluting promotions (RM3 Dim Sum leakage), >RM92K dormant Gold-tier wallet liabilities, Cheras branch complaint spikes across 3,703 NLP-scored reviews, and unutilized weekday booking slots.  
+⚙️ **Analytical & Decision-Support Workflow**: Engineered a unified **24-page enterprise Star Schema (11 Dimensions + 12 Fact tables)** integrating conversational AI customer service telemetry (**16,500 AI chats @ 78.3% auto-resolution**) with a **Prioritized Management Action Plan**.  
+💰 **Measured Business ROI**: Propelled **RM20.69M revenue (103.5% vs RM20M board quota)** across 5 outlets and delivered a quantified **RM799,562 Management Revenue Recovery Roadmap** alongside RM3.64M staff upsell tracking.  
+📊 **Core Project KPIs**: `45,000 Dining Bills` · `RM20.69M Sales (103.5% Target)` · `78.3% AI Auto-Resolution` · `RM799,562 Revenue Recovery Plan`
+
+<table>
+  <tr>
+    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/ravinder0710/emperor-restaurant-analytics-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/emperor-restaurant-analytics-powerbi/main/page_01_overview.png" width="400" alt="Emperor Cuisine Overview" /></a></td>
+    <td align="center"><a href="https://github.com/ravinder0710/emperor-restaurant-analytics-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/emperor-restaurant-analytics-powerbi_pipeline.png" width="400" alt="Emperor Restaurant Data Architecture Pipeline" /></a></td>
+  </tr>
+</table>
+
+---
+
+### 2. 🏦 Bank Loan Portfolio Risk & Liquidity Analytics
 🔗 **Repository**: <a href="https://github.com/ravinder0710/bank-loan-analysis-sql-powerbi-python" target="_blank" rel="noopener noreferrer"><b>bank-loan-analysis-sql-powerbi-python</b></a>  
 🛠️ **Tech Stack**: `MySQL` · `Power BI` · `Python (Pandas, Seaborn)` · `DAX`  
 🚨 **Proactive Problem Detection**: Surfaced silent DTI exposure and high-default risk clustering across Grades E–G and Charged-Off tranches (**13.82% bad loan ratio / $28.25M unrecovered capital write-off**) before delinquent cohorts eroded institutional liquidity.  
@@ -209,7 +230,91 @@
 
 ---
 
-### 2. 🛡️ Financial Fraud Behavioral Risk & Anomaly Intelligence
+### 3. 📉 Customer Churn Behavioral Analytics & Retention Engine
+🔗 **Repository**: <a href="https://github.com/ravinder0710/customer-churn-analysis-python" target="_blank" rel="noopener noreferrer"><b>customer-churn-analysis-python</b></a>  
+🛠️ **Tech Stack**: `Python (Pandas, NumPy, Seaborn, Matplotlib)` · `Exploratory Data Analysis`  
+🚨 **Proactive Problem Detection**: Audited 10,000 subscribers and refuted false assumptions (`0.00` correlation with support escalations), pinning down the true attrition cliff in early tenure cohorts (`<12 months`) and isolating **2,727 High-Risk Score (70+) accounts**.  
+⚙️ **Analytical & Decision-Support Workflow**: Built a reproducible Python ingestion, missing-value imputation, and vectorized risk-scoring pipeline (`tenure_group`, `churn_risk` flags) joining 3 relational workbooks without row-explosion data leakage.  
+💰 **Measured Business ROI**: Quantified **$73,267.54 Monthly Recurring Revenue ($879K+ Annualized MRR) at risk** across the 27.27% churn cohort, enabling targeted Month 1–12 onboarding retention triggers before cancellation occurs.  
+📊 **Core Project KPIs**: `10,000 Subscriber Cohort` · `27.27% Churn Rate Isolated` · `$73,267.54/mo MRR at Risk` · `2,727 High-Risk Accounts Flagged`
+
+<table>
+  <tr>
+    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/ravinder0710/customer-churn-analysis-python" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/customer-churn-analysis-python/main/customer_distribution_by_churn_risk.png" width="400" alt="Customer Churn Risk Overview" /></a></td>
+    <td align="center"><a href="https://github.com/ravinder0710/customer-churn-analysis-python" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/customer-churn-analysis-python_pipeline.png" width="400" alt="Customer Churn Data Architecture Pipeline" /></a></td>
+  </tr>
+</table>
+
+---
+
+### 4. 🏥 Healthcare Provider Analytics & Revenue Cycle Management (RCM) Suite
+🔗 **Repository**: <a href="https://github.com/ravinder0710/healthcare-provider-analytics-powerbi" target="_blank" rel="noopener noreferrer"><b>healthcare-provider-analytics-powerbi</b></a>  
+🛠️ **Tech Stack**: `Power BI (Dual Theme)` · `Advanced DAX` · `Star/Snowflake Schema` · `SQL Views` · `Field Parameters`  
+🚨 **Proactive Problem Detection**: Surfaced uncollected hospital billing gaps — exposing **£1.13M (33.6%) patient out-of-pocket liability leakage**, length-of-stay (LOS) bed bottlenecks, and concentrated dependency (`55.4% revenue`) on just 2 imaging procedures (X-Ray & CT Scan).  
+⚙️ **Analytical & Decision-Support Workflow**: Architected an **8-entity Star/Snowflake clinical model** using active/inactive `USERELATIONSHIP()` date roles, dynamic `SUMX` bed-charge iterators, and runtime DAX Field Parameters in a WCAG-compliant Light/Dark cockpit.  
+💰 **Measured Business ROI**: Reconciled **£3.36M gross hospital billing** across 5,000 patient visits (**£2.23M / 66.4% payor settled**), equipping revenue controllers with instant denial & LOS bed-utilization visibility.  
+📊 **Core Project KPIs**: `5,000 Encounters` · `£3.36M Billing Reconciled` · `£2.23M Insurance Settled` · `£1.13M Self-Pay Risk Isolated` · `Dynamic Field Parameters`
+
+<table>
+  <tr>
+    <td width="50%" align="center"><b>📊 Interactive Dashboards (Light & Dark Executive Themes)</b></td>
+    <td width="50%" align="center"><b>🏗️ Semantic Data Model & Architecture</b></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/healthcare-provider-analytics-powerbi" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/healthcare-provider-analytics-powerbi/main/screenshots/healthcare_dashboard_light.png" width="400" alt="Healthcare Provider Dashboard (Light Mode)" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/ravinder0710/healthcare-provider-analytics-powerbi" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/healthcare-provider-analytics-powerbi/main/screenshots/healthcare_dashboard_dark.png" width="400" alt="Healthcare Provider Dashboard (Dark Mode)" />
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/healthcare-provider-analytics-powerbi" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/healthcare-provider-analytics-powerbi_pipeline.png" width="400" alt="Healthcare Data Architecture Pipeline" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+---
+
+### 5. 🛒 Global Retail Sales & Profit Intelligence (AdventureWorks DW)
+🔗 **Repository**: <a href="https://github.com/ravinder0710/adventure-works-sales-profit-excel" target="_blank" rel="noopener noreferrer"><b>adventure-works-sales-profit-excel</b></a>  
+🛠️ **Tech Stack**: `Microsoft Excel (Power Pivot)` · `Power Query` · `DAX (xVelocity Engine)`  
+🚨 **Proactive Problem Detection**: Uncovered a severe silent inventory capital trap — isolating **448 of 606 catalog SKUs (73.9%) as completely unsold dead inventory** draining warehouse carrying capital, while detecting 95.43% profit dependency on >$150 tiers.  
+⚙️ **Analytical & Decision-Support Workflow**: Replaced brittle manual VLOOKUP spreadsheets with a normalized Star Schema (`xVelocity` in-memory engine) and automated DAX catalog-audit measures (`[All Products] - [Sold Products]`) for instant SKU rationalization.  
+💰 **Measured Business ROI**: Modeled **$307.09M revenue & $126.29M operating profit (41.1% margin)** across 60,400 orders, pinpointing **$67.65M (53.56%) profit concentration** in the 50+ cohort to realign marketing ROI & liquidate 448 dead SKUs.  
+📊 **Core Project KPIs**: `60,400 Orders` · `$307.09M Total Revenue` · `$126.29M Operating Profit` · `41.1% Profit Margin` · `73.9% Dead Inventory Flagged`
+
+<table>
+  <tr>
+    <td width="50%" align="center"><b>📊 Time Analysis Dashboard Overview</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/adventure-works-sales-profit-excel" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/adventure-works-sales-profit-excel/main/dashboard_time_analysis.png" width="400" alt="AdventureWorks Sales & Margin Trends" />
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ravinder0710/adventure-works-sales-profit-excel" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/adventure-works-sales-profit-excel_pipeline.png" width="400" alt="AdventureWorks Data Architecture Pipeline" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 6. 🛡️ Financial Fraud Behavioral Risk & Anomaly Intelligence
 🔗 **Repository**: <a href="https://github.com/ravinder0710/fraud-intelligence-dashboard-powerbi-claude-MCP" target="_blank" rel="noopener noreferrer"><b>fraud-intelligence-dashboard-powerbi-claude-MCP</b></a>  
 🛠️ **Tech Stack**: `Power BI` · `Microsoft Power BI MCP via VS Code through Claude` · `DAX` · `Forensic Behavioral Modeling`  
 🚨 **Proactive Problem Detection**: Detected high-velocity fraud vectors in real time — flagging **10.2× risk uplift on foreign IP logins (24.8% fraud)**, **6.6× uplift on 3+ failed logins**, and **3.6× uplift on first-time beneficiaries** across 37,901 transactions.  
@@ -242,57 +347,7 @@
 
 ---
 
-### 3. 💰 Personal Finance & Wealth Cash-Flow Intelligence
-🔗 **Repository**: <a href="https://github.com/ravinder0710/personal-financial-analytics-powerbi" target="_blank" rel="noopener noreferrer"><b>personal-financial-analytics-powerbi</b></a>  
-🛠️ **Tech Stack**: `Power BI` · `DAX Time Intelligence` · `Power Query` · `Dynamic SVG Visuals`  
-🚨 **Proactive Problem Detection**: Flagged silent discretionary lifestyle creep (**51% "Want" allocation totaling $653.8K**) and member-level savings deficits falling beneath the 30% financial solvency guardrail.  
-⚙️ **Analytical & Decision-Support Workflow**: Built a dynamic budget threshold engine using DAX Time Intelligence (`MTD`, `YTD`, `YoY`) and custom SVG progress gauges to flag overspend alerts and reallocate cash flows.  
-💰 **Measured Business ROI**: Reconciled **$1.82M inflow against $1.28M outflow**, driving a **+45.08% YoY net surplus surge** and lifting household savings velocity from **24.98% to 33.86% (+8.88% pts)** in 2024.  
-📊 **Core Project KPIs**: `2,216 Household Entries` · `$1.82M Total Inflow` · `$1.28M Total Outflow` · `29.57% Cumulative Savings Rate` · `33.86% 2024 Savings Benchmark`
-
-<table>
-  <tr>
-    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
-    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/ravinder0710/personal-financial-analytics-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/personal-financial-analytics-powerbi/main/page_1_financial_overview.png" width="400" alt="Personal Finance Dashboard Overview" /></a></td>
-    <td align="center"><a href="https://github.com/ravinder0710/personal-financial-analytics-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/personal-financial-analytics-powerbi_pipeline.png" width="400" alt="Personal Finance Data Architecture Pipeline" /></a></td>
-  </tr>
-</table>
-
----
-
-### 4. 🛒 Global Retail Sales & Profit Intelligence (AdventureWorks DW)
-🔗 **Repository**: <a href="https://github.com/ravinder0710/adventure-works-sales-profit-excel" target="_blank" rel="noopener noreferrer"><b>adventure-works-sales-profit-excel</b></a>  
-🛠️ **Tech Stack**: `Microsoft Excel (Power Pivot)` · `Power Query` · `DAX (xVelocity Engine)`  
-🚨 **Proactive Problem Detection**: Uncovered a severe silent inventory capital trap — isolating **448 of 606 catalog SKUs (73.9%) as completely unsold dead inventory** draining warehouse carrying capital, while detecting 95.43% profit dependency on >$150 tiers.  
-⚙️ **Analytical & Decision-Support Workflow**: Replaced brittle manual VLOOKUP spreadsheets with a normalized Star Schema (`xVelocity` in-memory engine) and automated DAX catalog-audit measures (`[All Products] - [Sold Products]`) for instant SKU rationalization.  
-💰 **Measured Business ROI**: Modeled **$307.09M revenue & $126.29M operating profit (41.1% margin)** across 60,400 orders, pinpointing **$67.65M (53.56%) profit concentration** in the 50+ cohort to realign marketing ROI & liquidate 448 dead SKUs.  
-📊 **Core Project KPIs**: `60,400 Orders` · `$307.09M Total Revenue` · `$126.29M Operating Profit` · `41.1% Profit Margin` · `73.9% Dead Inventory Flagged`
-
-<table>
-  <tr>
-    <td width="50%" align="center"><b>📊 Time Analysis Dashboard Overview</b></td>
-    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle">
-      <a href="https://github.com/ravinder0710/adventure-works-sales-profit-excel" target="_blank" rel="noopener noreferrer">
-        <img src="https://raw.githubusercontent.com/ravinder0710/adventure-works-sales-profit-excel/main/dashboard_time_analysis.png" width="400" alt="AdventureWorks Sales & Margin Trends" />
-      </a>
-    </td>
-    <td align="center" valign="middle">
-      <a href="https://github.com/ravinder0710/adventure-works-sales-profit-excel" target="_blank" rel="noopener noreferrer">
-        <img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/adventure-works-sales-profit-excel_pipeline.png" width="400" alt="AdventureWorks Data Architecture Pipeline" />
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
-### 5. 🚌 Public Transit & Fleet Operations Intelligence Dashboard
+### 7. 🚌 Public Transit & Fleet Operations Intelligence Dashboard
 🔗 **Repository**: <a href="https://github.com/ravinder0710/public-transit-fleet-operations-excel-claude-MCP" target="_blank" rel="noopener noreferrer"><b>public-transit-fleet-operations-excel-claude-MCP</b></a>  
 🛠️ **Tech Stack**: `Microsoft Excel` · `Power Pivot` · `DAX` · `Microsoft Excel MCP via VS Code through Claude` · `Power Query`  
 🚨 **Proactive Problem Detection**: Automatically flagged severe fleet misallocation across 6,587 journeys — isolating **29 over-utilized buses (≥90% rush-hour overcrowding)** alongside **19 under-utilized buses (<50% load)** wasting fuel & asset capacity.  
@@ -313,91 +368,7 @@
 
 ---
 
-### 6. ☕ Coffee Shop Sales & Market Expansion Intelligence
-🔗 **Repository**: <a href="https://github.com/ravinder0710/coffee-shop-sales-sql-powerbi" target="_blank" rel="noopener noreferrer"><b>coffee-shop-sales-sql-powerbi</b></a>  
-🛠️ **Tech Stack**: `PostgreSQL` · `MySQL` · `Power BI` · `DAX Time Intelligence`  
-🚨 **Proactive Problem Detection**: Exposed peak-window staffing bottlenecks (45% of daily volume jammed into 7–10 AM) and capital expansion risk from blindly selecting high-rent cities over high unit-economics markets.  
-⚙️ **Analytical & Decision-Support Workflow**: Engineered a 10-query SQL ranking & rent-efficiency engine (`CTEs`, `DENSE_RANK()`, `LAG()`) paired with custom Power BI calendar/hourly tooltips for automated labor shift & site scoring.  
-💰 **Measured Business ROI**: De-risked retail capital allocation across 14 metro markets by isolating top-3 ROI cities (**Pune: ₹15.3K rent efficiency, Delhi: 7.7M consumers, Jaipur: ₹156 rent/buyer**) and re-balancing 149,116 POS shifts (**+31.8% MoM May revenue surge**).  
-📊 **Core Project KPIs**: `149,116 POS Transactions` · `14 Metro Markets Scored` · `Top 3 ROI Cities (Pune, Delhi, Jaipur)` · `45% Morning Peak Concentration`
-
-<table>
-  <tr>
-    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
-    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/ravinder0710/coffee-shop-sales-sql-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/coffee-shop-sales-sql-powerbi/main/assets/coffee_shop_sales_dashboard.png" width="400" alt="Coffee Shop Dashboard Overview" /></a></td>
-    <td align="center"><a href="https://github.com/ravinder0710/coffee-shop-sales-sql-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/coffee-shop-sales-sql-powerbi_pipeline.png" width="400" alt="Coffee Shop Data Architecture Pipeline" /></a></td>
-  </tr>
-</table>
-
----
-
-### 7. 📉 Customer Churn Behavioral Analytics & Retention Engine
-🔗 **Repository**: <a href="https://github.com/ravinder0710/customer-churn-analysis-python" target="_blank" rel="noopener noreferrer"><b>customer-churn-analysis-python</b></a>  
-🛠️ **Tech Stack**: `Python (Pandas, NumPy, Seaborn, Matplotlib)` · `Exploratory Data Analysis`  
-🚨 **Proactive Problem Detection**: Audited 10,000 subscribers and refuted false assumptions (`0.00` correlation with support escalations), pinning down the true attrition cliff in early tenure cohorts (`<12 months`) and isolating **2,727 High-Risk Score (70+) accounts**.  
-⚙️ **Analytical & Decision-Support Workflow**: Built a reproducible Python ingestion, missing-value imputation, and vectorized risk-scoring pipeline (`tenure_group`, `churn_risk` flags) joining 3 relational workbooks without row-explosion data leakage.  
-💰 **Measured Business ROI**: Quantified **$73,267.54 Monthly Recurring Revenue ($879K+ Annualized MRR) at risk** across the 27.27% churn cohort, enabling targeted Month 1–12 onboarding retention triggers before cancellation occurs.  
-📊 **Core Project KPIs**: `10,000 Subscriber Cohort` · `27.27% Churn Rate Isolated` · `$73,267.54/mo MRR at Risk` · `2,727 High-Risk Accounts Flagged`
-
-<table>
-  <tr>
-    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
-    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/ravinder0710/customer-churn-analysis-python" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/customer-churn-analysis-python/main/customer_distribution_by_churn_risk.png" width="400" alt="Customer Churn Risk Overview" /></a></td>
-    <td align="center"><a href="https://github.com/ravinder0710/customer-churn-analysis-python" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/customer-churn-analysis-python_pipeline.png" width="400" alt="Customer Churn Data Architecture Pipeline" /></a></td>
-  </tr>
-</table>
-
----
-
-### 8. 📱 Meta Ad Campaign Performance & Marketing Intelligence
-🔗 **Repository**: <a href="https://github.com/ravinder0710/meta-ad-campaign-performance-powerbi" target="_blank" rel="noopener noreferrer"><b>meta-ad-campaign-performance-powerbi</b></a>  
-🛠️ **Tech Stack**: `Power BI` · `DAX Parameterization` · `PostgreSQL` · `Snowflake Schema`  
-🚨 **Proactive Problem Detection**: Isolated ad-spend waste and mid-funnel creative drop-off across **$2.54M marketing budget** — catching static Image creative conversion leakage (3.95% CVR) versus high-efficiency formats.  
-⚙️ **Analytical & Decision-Support Workflow**: Engineered a 5-table Snowflake dimensional model (`400,000 ad events`) driven by live **DAX Field Parameters**, dynamic chart titles, and SQL verification views so media buyers switch funnel diagnostics with one click.  
-💰 **Measured Business ROI**: Audited 339.8K impressions & 2,031 conversions, proving **Instagram Stories delivered 5.69% CVR (44% more efficient than static Feeds)** and guiding budget reallocation into peak 7–9 AM / 7–10 PM commuter windows.  
-📊 **Core Project KPIs**: `400,000 Ad Interaction Events` · `$2.54M Ad Spend Audited` · `11.79% Funnel CTR` · `5.69% Stories CVR Leader` · `Dynamic Field Parameters`
-
-<table>
-  <tr>
-    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
-    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/ravinder0710/meta-ad-campaign-performance-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/meta-ad-campaign-performance-powerbi/main/assets/meta_ad_facebook_dashboard.png" width="400" alt="Meta Ad Facebook Overview" /></a></td>
-    <td align="center"><a href="https://github.com/ravinder0710/meta-ad-campaign-performance-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/meta-ad-campaign-performance-powerbi_pipeline.png" width="400" alt="Meta Ad Data Architecture Pipeline" /></a></td>
-  </tr>
-</table>
-
----
-
-### 9. 🍽️ Emperor Cuisine Restaurant Enterprise BI Platform
-🔗 **Repository**: <a href="https://github.com/ravinder0710/emperor-restaurant-analytics-powerbi" target="_blank" rel="noopener noreferrer"><b>emperor-restaurant-analytics-powerbi</b></a>  
-🛠️ **Tech Stack**: `Power BI (24 Pages)` · `Star Schema (11 Dims + 12 Facts)` · `DAX` · `AI Sentiment`  
-🚨 **Proactive Problem Detection**: Flagged margin-diluting promotions (RM3 Dim Sum leakage), >RM92K dormant Gold-tier wallet liabilities, Cheras branch complaint spikes across 3,703 NLP-scored reviews, and unutilized weekday booking slots.  
-⚙️ **Analytical & Decision-Support Workflow**: Engineered a unified **24-page enterprise Star Schema (11 Dimensions + 12 Fact tables)** integrating conversational AI customer service telemetry (**16,500 AI chats @ 78.3% auto-resolution**) with a **Prioritized Management Action Plan**.  
-💰 **Measured Business ROI**: Propelled **RM20.69M revenue (103.5% vs RM20M board quota)** across 5 outlets and delivered a quantified **RM799,562 Management Revenue Recovery Roadmap** alongside RM3.64M staff upsell tracking.  
-📊 **Core Project KPIs**: `45,000 Dining Bills` · `RM20.69M Sales (103.5% Target)` · `78.3% AI Auto-Resolution` · `RM799,562 Revenue Recovery Plan`
-
-<table>
-  <tr>
-    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
-    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/ravinder0710/emperor-restaurant-analytics-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/emperor-restaurant-analytics-powerbi/main/page_01_overview.png" width="400" alt="Emperor Cuisine Overview" /></a></td>
-    <td align="center"><a href="https://github.com/ravinder0710/emperor-restaurant-analytics-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/emperor-restaurant-analytics-powerbi_pipeline.png" width="400" alt="Emperor Restaurant Data Architecture Pipeline" /></a></td>
-  </tr>
-</table>
-
----
-
-### 10. 👥 HR Workforce Intelligence & Decision Support Dashboard
+### 8. 👥 HR Workforce Intelligence & Decision Support Dashboard
 🔗 **Repository**: <a href="https://github.com/ravinder0710/hr-workforce-intelligence-powerbi" target="_blank" rel="noopener noreferrer"><b>hr-workforce-intelligence-powerbi</b></a>  
 🛠️ **Tech Stack**: `Power BI (6 Pages)` · `Power Query` · `DAX` · `Rule-Based Decision Support`  
 🚨 **Proactive Problem Detection**: Isolated systemic attrition cliffs (16.82% exits across 2,925 employees) driven by stagnant 10–15 yr promotion cycles and high-burnout R&D / early-tenure cohorts before regrettable talent loss occurred.  
@@ -430,34 +401,64 @@
 
 ---
 
-### 11. 🏥 Healthcare Provider Analytics & Revenue Cycle Management (RCM) Suite
-🔗 **Repository**: <a href="https://github.com/ravinder0710/healthcare-provider-analytics-powerbi" target="_blank" rel="noopener noreferrer"><b>healthcare-provider-analytics-powerbi</b></a>  
-🛠️ **Tech Stack**: `Power BI (Dual Theme)` · `Advanced DAX` · `Star/Snowflake Schema` · `SQL Views` · `Field Parameters`  
-🚨 **Proactive Problem Detection**: Surfaced uncollected hospital billing gaps — exposing **£1.13M (33.6%) patient out-of-pocket liability leakage**, length-of-stay (LOS) bed bottlenecks, and concentrated dependency (`55.4% revenue`) on just 2 imaging procedures (X-Ray & CT Scan).  
-⚙️ **Analytical & Decision-Support Workflow**: Architected an **8-entity Star/Snowflake clinical model** using active/inactive `USERELATIONSHIP()` date roles, dynamic `SUMX` bed-charge iterators, and runtime DAX Field Parameters in a WCAG-compliant Light/Dark cockpit.  
-💰 **Measured Business ROI**: Reconciled **£3.36M gross hospital billing** across 5,000 patient visits (**£2.23M / 66.4% payor settled**), equipping revenue controllers with instant denial & LOS bed-utilization visibility.  
-📊 **Core Project KPIs**: `5,000 Encounters` · `£3.36M Billing Reconciled` · `£2.23M Insurance Settled` · `£1.13M Self-Pay Risk Isolated` · `Dynamic Field Parameters`
+### 9. 💰 Personal Finance & Wealth Cash-Flow Intelligence
+🔗 **Repository**: <a href="https://github.com/ravinder0710/personal-financial-analytics-powerbi" target="_blank" rel="noopener noreferrer"><b>personal-financial-analytics-powerbi</b></a>  
+🛠️ **Tech Stack**: `Power BI` · `DAX Time Intelligence` · `Power Query` · `Dynamic SVG Visuals`  
+🚨 **Proactive Problem Detection**: Flagged silent discretionary lifestyle creep (**51% "Want" allocation totaling $653.8K**) and member-level savings deficits falling beneath the 30% financial solvency guardrail.  
+⚙️ **Analytical & Decision-Support Workflow**: Built a dynamic budget threshold engine using DAX Time Intelligence (`MTD`, `YTD`, `YoY`) and custom SVG progress gauges to flag overspend alerts and reallocate cash flows.  
+💰 **Measured Business ROI**: Reconciled **$1.82M inflow against $1.28M outflow**, driving a **+45.08% YoY net surplus surge** and lifting household savings velocity from **24.98% to 33.86% (+8.88% pts)** in 2024.  
+📊 **Core Project KPIs**: `2,216 Household Entries` · `$1.82M Total Inflow` · `$1.28M Total Outflow` · `29.57% Cumulative Savings Rate` · `33.86% 2024 Savings Benchmark`
 
 <table>
   <tr>
-    <td width="50%" align="center"><b>📊 Interactive Dashboards (Light & Dark Executive Themes)</b></td>
-    <td width="50%" align="center"><b>🏗️ Semantic Data Model & Architecture</b></td>
+    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
   </tr>
   <tr>
-    <td align="center" valign="middle">
-      <a href="https://github.com/ravinder0710/healthcare-provider-analytics-powerbi" target="_blank" rel="noopener noreferrer">
-        <img src="https://raw.githubusercontent.com/ravinder0710/healthcare-provider-analytics-powerbi/main/screenshots/healthcare_dashboard_light.png" width="400" alt="Healthcare Provider Dashboard (Light Mode)" />
-      </a>
-      <br /><br />
-      <a href="https://github.com/ravinder0710/healthcare-provider-analytics-powerbi" target="_blank" rel="noopener noreferrer">
-        <img src="https://raw.githubusercontent.com/ravinder0710/healthcare-provider-analytics-powerbi/main/screenshots/healthcare_dashboard_dark.png" width="400" alt="Healthcare Provider Dashboard (Dark Mode)" />
-      </a>
-    </td>
-    <td align="center" valign="middle">
-      <a href="https://github.com/ravinder0710/healthcare-provider-analytics-powerbi" target="_blank" rel="noopener noreferrer">
-        <img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/healthcare-provider-analytics-powerbi_pipeline.png" width="400" alt="Healthcare Data Architecture Pipeline" />
-      </a>
-    </td>
+    <td align="center"><a href="https://github.com/ravinder0710/personal-financial-analytics-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/personal-financial-analytics-powerbi/main/page_1_financial_overview.png" width="400" alt="Personal Finance Dashboard Overview" /></a></td>
+    <td align="center"><a href="https://github.com/ravinder0710/personal-financial-analytics-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/personal-financial-analytics-powerbi_pipeline.png" width="400" alt="Personal Finance Data Architecture Pipeline" /></a></td>
+  </tr>
+</table>
+
+---
+
+### 10. 📱 Meta Ad Campaign Performance & Marketing Intelligence
+🔗 **Repository**: <a href="https://github.com/ravinder0710/meta-ad-campaign-performance-powerbi" target="_blank" rel="noopener noreferrer"><b>meta-ad-campaign-performance-powerbi</b></a>  
+🛠️ **Tech Stack**: `Power BI` · `DAX Parameterization` · `PostgreSQL` · `Snowflake Schema`  
+🚨 **Proactive Problem Detection**: Isolated ad-spend waste and mid-funnel creative drop-off across **$2.54M marketing budget** — catching static Image creative conversion leakage (3.95% CVR) versus high-efficiency formats.  
+⚙️ **Analytical & Decision-Support Workflow**: Engineered a 5-table Snowflake dimensional model (`400,000 ad events`) driven by live **DAX Field Parameters**, dynamic chart titles, and SQL verification views so media buyers switch funnel diagnostics with one click.  
+💰 **Measured Business ROI**: Audited 339.8K impressions & 2,031 conversions, proving **Instagram Stories delivered 5.69% CVR (44% more efficient than static Feeds)** and guiding budget reallocation into peak 7–9 AM / 7–10 PM commuter windows.  
+📊 **Core Project KPIs**: `400,000 Ad Interaction Events` · `$2.54M Ad Spend Audited` · `11.79% Funnel CTR` · `5.69% Stories CVR Leader` · `Dynamic Field Parameters`
+
+<table>
+  <tr>
+    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/ravinder0710/meta-ad-campaign-performance-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/meta-ad-campaign-performance-powerbi/main/assets/meta_ad_facebook_dashboard.png" width="400" alt="Meta Ad Facebook Overview" /></a></td>
+    <td align="center"><a href="https://github.com/ravinder0710/meta-ad-campaign-performance-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/meta-ad-campaign-performance-powerbi_pipeline.png" width="400" alt="Meta Ad Data Architecture Pipeline" /></a></td>
+  </tr>
+</table>
+
+---
+
+### 11. ☕ Coffee Shop Sales & Market Expansion Intelligence
+🔗 **Repository**: <a href="https://github.com/ravinder0710/coffee-shop-sales-sql-powerbi" target="_blank" rel="noopener noreferrer"><b>coffee-shop-sales-sql-powerbi</b></a>  
+🛠️ **Tech Stack**: `PostgreSQL` · `MySQL` · `Power BI` · `DAX Time Intelligence`  
+🚨 **Proactive Problem Detection**: Exposed peak-window staffing bottlenecks (45% of daily volume jammed into 7–10 AM) and capital expansion risk from blindly selecting high-rent cities over high unit-economics markets.  
+⚙️ **Analytical & Decision-Support Workflow**: Engineered a 10-query SQL ranking & rent-efficiency engine (`CTEs`, `DENSE_RANK()`, `LAG()`) paired with custom Power BI calendar/hourly tooltips for automated labor shift & site scoring.  
+💰 **Measured Business ROI**: De-risked retail capital allocation across 14 metro markets by isolating top-3 ROI cities (**Pune: ₹15.3K rent efficiency, Delhi: 7.7M consumers, Jaipur: ₹156 rent/buyer**) and re-balancing 149,116 POS shifts (**+31.8% MoM May revenue surge**).  
+📊 **Core Project KPIs**: `149,116 POS Transactions` · `14 Metro Markets Scored` · `Top 3 ROI Cities (Pune, Delhi, Jaipur)` · `45% Morning Peak Concentration`
+
+<table>
+  <tr>
+    <td width="50%" align="center"><b>📊 Dashboard 1st Page Overview</b></td>
+    <td width="50%" align="center"><b>🏗️ Data Architecture & Pipeline</b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/ravinder0710/coffee-shop-sales-sql-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/coffee-shop-sales-sql-powerbi/main/assets/coffee_shop_sales_dashboard.png" width="400" alt="Coffee Shop Dashboard Overview" /></a></td>
+    <td align="center"><a href="https://github.com/ravinder0710/coffee-shop-sales-sql-powerbi" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/ravinder0710/ravinder0710/main/pipeline_diagrams/coffee-shop-sales-sql-powerbi_pipeline.png" width="400" alt="Coffee Shop Data Architecture Pipeline" /></a></td>
   </tr>
 </table>
 
